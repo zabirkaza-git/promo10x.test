@@ -120,6 +120,61 @@
     #lightbox.show {
       display: flex;
     }
+    /* Interactive 3D Social Slide Showcase */
+    .social-stage {
+      perspective: 1100px;
+      height: 330px;
+    }
+    @media (min-width: 640px) {
+      .social-stage {
+        height: 360px;
+      }
+    }
+    .social-slide {
+      position: absolute;
+      top: 50%;
+      left: 50%;
+      width: 175px;
+      transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1), opacity 0.45s ease, filter 0.45s ease;
+      transform-origin: center center;
+      will-change: transform, opacity;
+    }
+    @media (min-width: 640px) {
+      .social-slide {
+        width: 195px;
+      }
+    }
+    .social-slide.is-active {
+      transform: translate(-50%, -50%) scale(1) rotateY(0deg);
+      opacity: 1;
+      z-index: 30;
+      filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.45));
+      cursor: zoom-in;
+    }
+    .social-slide.is-prev {
+      transform: translate(-112%, -50%) scale(0.78) rotateY(18deg);
+      opacity: 0.48;
+      z-index: 10;
+      filter: blur(0.4px) brightness(0.82);
+      cursor: pointer;
+    }
+    .social-slide.is-next {
+      transform: translate(12%, -50%) scale(0.78) rotateY(-18deg);
+      opacity: 0.48;
+      z-index: 10;
+      filter: blur(0.4px) brightness(0.82);
+      cursor: pointer;
+    }
+    .social-slide.is-prev:hover,
+    .social-slide.is-next:hover {
+      opacity: 0.78;
+    }
+    .social-tab.active {
+      background: linear-gradient(135deg, #ECE0C8 0%, #D1B077 100%);
+      color: #2E0410;
+      border-color: transparent;
+      box-shadow: 0 8px 20px -6px rgba(209, 176, 119, 0.5);
+    }
   </style>
 </head>
 
@@ -267,85 +322,121 @@
           </div>
         </div>
 
-        <!-- Right: Social Proof Card -->
+        <!-- Right: Interactive Social Proof Carousel Card -->
         <div class="lg:col-span-5">
-          <div class="glass-card rounded-3xl p-6 sm:p-8 shadow-2xl relative">
+          <div id="socialShowcase" class="glass-card rounded-3xl p-5 sm:p-7 shadow-2xl relative">
             <div class="absolute -top-4 right-6 bg-champagne-400 text-burgundy-950 text-xs font-extrabold px-4 py-1.5 rounded-full shadow-lg uppercase tracking-wider">
               4.2+ Juta Gabungan Followers
             </div>
 
-            <div class="flex items-center gap-4 mb-6 pb-6 border-b border-white/10">
-              <div class="w-16 h-16 rounded-2xl overflow-hidden border-2 border-champagne-400 shrink-0">
+            <!-- Header -->
+            <div class="flex items-center gap-3.5 mb-5 pb-4 border-b border-white/10">
+              <div class="w-12 h-12 sm:w-14 sm:h-14 rounded-2xl overflow-hidden border-2 border-champagne-400 shrink-0">
                 <img src="asset/image/profil-ik.jpg" alt="Irfan Khairi" class="w-full h-full object-cover"
-                  onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#4C0A1E';this.parentElement.innerHTML='<span class=\'font-serif font-bold text-2xl text-champagne-200 flex items-center justify-center h-full\'>IK</span>'">
+                  onerror="this.onerror=null;this.style.display='none';this.parentElement.style.background='#4C0A1E';this.parentElement.innerHTML='<span class=\'font-serif font-bold text-xl text-champagne-200 flex items-center justify-center h-full\'>IK</span>'">
               </div>
-              <div>
+              <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
-                  <h2 class="font-bold text-xl text-white">Irfan Khairi</h2>
-                  <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sky-500 text-white text-[10px]">
+                  <h2 class="font-bold text-lg sm:text-xl text-white">Irfan Khairi</h2>
+                  <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sky-500 text-white text-[10px] shrink-0">
                     <i data-lucide="check" class="w-3 h-3 stroke-[3]"></i>
                   </span>
                 </div>
-                <p class="text-sm text-burgundy-200">Pakar Perniagaan Internet &amp; Mentor Usahawan</p>
+                <p class="text-xs sm:text-sm text-burgundy-200 truncate">Pakar Perniagaan Internet &amp; Mentor Usahawan</p>
               </div>
             </div>
 
-            <!-- Platform Stats -->
-            <div class="space-y-3">
-              <!-- TikTok -->
-              <div class="bg-burgundy-950/70 border border-white/10 rounded-2xl p-4 flex items-center justify-between hover:border-champagne-400/40 transition-colors">
-                <div class="flex items-center gap-3.5">
-                  <div class="w-11 h-11 rounded-xl bg-black flex items-center justify-center text-white border border-white/15">
-                    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
-                  </div>
-                  <div>
-                    <p class="font-bold text-white text-base">TikTok Official</p>
-                    <p class="text-xs text-burgundy-200">@irfankhairi</p>
-                  </div>
-                </div>
-                <div class="text-right">
-                  <span class="block text-xl sm:text-2xl font-extrabold text-champagne-300">2.0 JUTA</span>
-                  <span class="text-[11px] uppercase tracking-wider text-burgundy-300 font-semibold">Followers*</span>
+            <!-- Interactive Platform Switcher Tabs -->
+            <div class="grid grid-cols-3 gap-2 mb-4" role="tablist" aria-label="Platform Media Sosial Irfan Khairi">
+              <button type="button" onclick="goToSocialSlide(0)" data-tab="0" role="tab" aria-selected="true"
+                class="social-tab active flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                <span>TikTok</span>
+              </button>
+              <button type="button" onclick="goToSocialSlide(1)" data-tab="1" role="tab" aria-selected="false"
+                class="social-tab flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                <span>Facebook</span>
+              </button>
+              <button type="button" onclick="goToSocialSlide(2)" data-tab="2" role="tab" aria-selected="false"
+                class="social-tab flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                <span>Instagram</span>
+              </button>
+            </div>
+
+            <!-- 3D Phone Mockup Stage -->
+            <div class="relative social-stage overflow-hidden select-none" id="socialStage">
+              <!-- Slide 0: TikTok -->
+              <div class="social-slide is-active" data-slide="0" onclick="handleSocialSlideClick(0, 'asset/image/tiktok.png')">
+                <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
+                  <img src="asset/image/tiktok.png" alt="Profil TikTok Irfan Khairi (2.3M Followers)" class="w-full h-auto rounded-[20px] block">
+                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                    <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
+                  </span>
                 </div>
               </div>
 
-              <!-- Facebook -->
-              <div class="bg-burgundy-950/70 border border-white/10 rounded-2xl p-4 flex items-center justify-between hover:border-champagne-400/40 transition-colors">
-                <div class="flex items-center gap-3.5">
-                  <div class="w-11 h-11 rounded-xl bg-[#1877F2] flex items-center justify-center text-white">
-                    <i data-lucide="facebook" class="w-5 h-5 fill-current"></i>
-                  </div>
-                  <div>
-                    <p class="font-bold text-white text-base">Facebook Page</p>
-                    <p class="text-xs text-burgundy-200">Irfan Khairi Verified</p>
-                  </div>
-                </div>
-                <div class="text-right">
-                  <span class="block text-xl sm:text-2xl font-extrabold text-champagne-300">1.3 JUTA</span>
-                  <span class="text-[11px] uppercase tracking-wider text-burgundy-300 font-semibold">Followers*</span>
+              <!-- Slide 1: Facebook -->
+              <div class="social-slide is-next" data-slide="1" onclick="handleSocialSlideClick(1, 'asset/image/facebook.png')">
+                <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
+                  <img src="asset/image/facebook.png" alt="Profil Facebook Irfan Khairi (1.4M Followers)" class="w-full h-auto rounded-[20px] block">
+                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                    <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
+                  </span>
                 </div>
               </div>
 
-              <!-- Instagram -->
-              <div class="bg-burgundy-950/70 border border-white/10 rounded-2xl p-4 flex items-center justify-between hover:border-champagne-400/40 transition-colors">
-                <div class="flex items-center gap-3.5">
-                  <div class="w-11 h-11 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 flex items-center justify-center text-white">
-                    <i data-lucide="instagram" class="w-5 h-5"></i>
-                  </div>
-                  <div>
-                    <p class="font-bold text-white text-base">Instagram</p>
-                    <p class="text-xs text-burgundy-200">@irfan_khairi</p>
-                  </div>
+              <!-- Slide 2: Instagram -->
+              <div class="social-slide is-prev" data-slide="2" onclick="handleSocialSlideClick(2, 'asset/image/instagram.png')">
+                <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
+                  <img src="asset/image/instagram.png" alt="Profil Instagram Irfan Khairi (431K Followers)" class="w-full h-auto rounded-[20px] block">
+                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                    <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
+                  </span>
                 </div>
-                <div class="text-right">
-                  <span class="block text-xl sm:text-2xl font-extrabold text-champagne-300">428K+</span>
-                  <span class="text-[11px] uppercase tracking-wider text-burgundy-300 font-semibold">Followers*</span>
+              </div>
+
+              <!-- Prev / Next Arrows -->
+              <button type="button" onclick="stepSocialSlide(-1)" aria-label="Slide Sebelumnya"
+                class="absolute left-1 top-1/2 -translate-y-1/2 z-40 w-9 h-9 rounded-full bg-burgundy-950/80 hover:bg-champagne-400 text-white hover:text-burgundy-950 border border-white/20 flex items-center justify-center shadow-lg transition-all cursor-pointer">
+                <i data-lucide="chevron-left" class="w-5 h-5"></i>
+              </button>
+              <button type="button" onclick="stepSocialSlide(1)" aria-label="Slide Seterusnya"
+                class="absolute right-1 top-1/2 -translate-y-1/2 z-40 w-9 h-9 rounded-full bg-burgundy-950/80 hover:bg-champagne-400 text-white hover:text-burgundy-950 border border-white/20 flex items-center justify-center shadow-lg transition-all cursor-pointer">
+                <i data-lucide="chevron-right" class="w-5 h-5"></i>
+              </button>
+            </div>
+
+            <!-- Active Slide Dynamic Stats Bar -->
+            <div class="mt-3 bg-burgundy-950/75 border border-white/10 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+              <div class="flex items-center gap-3 min-w-0">
+                <div id="socialStatIcon" class="w-10 h-10 rounded-xl bg-black border border-white/15 flex items-center justify-center text-white shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
                 </div>
+                <div class="min-w-0">
+                  <p id="socialStatTitle" class="font-bold text-white text-sm sm:text-base truncate">TikTok Official</p>
+                  <p id="socialStatHandle" class="text-xs text-burgundy-200 truncate">@irfan.khairi &bull; 90.7M Likes</p>
+                </div>
+              </div>
+              <div class="text-right shrink-0">
+                <span id="socialStatCount" class="block text-lg sm:text-xl font-extrabold text-champagne-300 leading-tight">2.3 JUTA*</span>
+                <span class="text-[10px] uppercase tracking-wider text-burgundy-300 font-semibold">Followers</span>
               </div>
             </div>
 
-            <div class="mt-5 pt-4 border-t border-white/10 text-center">
-              <p class="text-xs text-burgundy-300">*Angka perlu disahkan sebelum penerbitan. Format: Instagram, Facebook &amp; TikTok Stories (1080×1920px).</p>
+            <!-- Dots + Note -->
+            <div class="mt-3.5 flex items-center justify-center gap-2">
+              <button type="button" onclick="goToSocialSlide(0)" data-dot="0" aria-label="TikTok"
+                class="social-dot h-2 w-6 rounded-full bg-champagne-400 transition-all cursor-pointer"></button>
+              <button type="button" onclick="goToSocialSlide(1)" data-dot="1" aria-label="Facebook"
+                class="social-dot h-2 w-2 rounded-full bg-white/30 hover:bg-white/60 transition-all cursor-pointer"></button>
+              <button type="button" onclick="goToSocialSlide(2)" data-dot="2" aria-label="Instagram"
+                class="social-dot h-2 w-2 rounded-full bg-white/30 hover:bg-white/60 transition-all cursor-pointer"></button>
+            </div>
+
+            <div class="mt-3.5 pt-3 border-t border-white/10 text-center">
+              <p class="text-[11px] sm:text-xs text-burgundy-300">*Angka perlu disahkan sebelum penerbitan. Klik telefon untuk besarkan paparan.</p>
             </div>
           </div>
         </div>
@@ -944,11 +1035,13 @@
           <div class="mt-6 flex gap-3">
             <a href="https://www.instagram.com/irfan_khairi/?hl=en" target="_blank" rel="noopener noreferrer"
               class="flex-1 py-3 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 text-white text-sm font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
-              <i data-lucide="instagram" class="w-4 h-4"></i> Instagram
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              Instagram
             </a>
             <a href="https://www.facebook.com/irfankhairi.fb" target="_blank" rel="noopener noreferrer"
               class="flex-1 py-3 rounded-xl bg-[#1877F2] text-white text-sm font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
-              <i data-lucide="facebook" class="w-4 h-4"></i> Facebook
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              Facebook
             </a>
           </div>
         </div>
@@ -1154,6 +1247,131 @@
     window.addEventListener('scroll', () => {
       navbar.classList.toggle('shadow-md', window.scrollY > 10);
     });
+
+    // Interactive 3D Social Showcase Carousel
+    const socialMeta = [
+      {
+        title: 'TikTok Official',
+        handle: '@irfan.khairi \u2022 90.7M Likes',
+        count: '2.3 JUTA*',
+        bg: 'bg-black border border-white/15',
+        svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>'
+      },
+      {
+        title: 'Facebook Page',
+        handle: 'Irfan Khairi Verified',
+        count: '1.4 JUTA*',
+        bg: 'bg-[#1877F2]',
+        svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>'
+      },
+      {
+        title: 'Instagram',
+        handle: '@irfan_khairi \u2022 4,212 Posts',
+        count: '431K*',
+        bg: 'bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600',
+        svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>'
+      }
+    ];
+    let currentSocialIdx = 0;
+    let socialTimer = null;
+
+    function renderSocialSlides() {
+      const total = socialMeta.length;
+      const slides = document.querySelectorAll('#socialStage .social-slide');
+      const tabs = document.querySelectorAll('#socialShowcase .social-tab');
+      const dots = document.querySelectorAll('#socialShowcase .social-dot');
+
+      slides.forEach((el, idx) => {
+        el.classList.remove('is-active', 'is-prev', 'is-next');
+        if (idx === currentSocialIdx) {
+          el.classList.add('is-active');
+        } else if (idx === (currentSocialIdx - 1 + total) % total) {
+          el.classList.add('is-prev');
+        } else {
+          el.classList.add('is-next');
+        }
+      });
+
+      tabs.forEach((tab, idx) => {
+        const active = idx === currentSocialIdx;
+        tab.classList.toggle('active', active);
+        tab.setAttribute('aria-selected', active);
+      });
+
+      dots.forEach((dot, idx) => {
+        const active = idx === currentSocialIdx;
+        dot.classList.toggle('w-6', active);
+        dot.classList.toggle('bg-champagne-400', active);
+        dot.classList.toggle('w-2', !active);
+        dot.classList.toggle('bg-white/30', !active);
+      });
+
+      const meta = socialMeta[currentSocialIdx];
+      const iconBox = document.getElementById('socialStatIcon');
+      iconBox.className = 'w-10 h-10 rounded-xl flex items-center justify-center text-white shrink-0 ' + meta.bg;
+      iconBox.innerHTML = meta.svg;
+      document.getElementById('socialStatTitle').textContent = meta.title;
+      document.getElementById('socialStatHandle').textContent = meta.handle;
+      document.getElementById('socialStatCount').textContent = meta.count;
+    }
+
+    function goToSocialSlide(idx) {
+      currentSocialIdx = (idx + socialMeta.length) % socialMeta.length;
+      renderSocialSlides();
+      resetSocialAutoplay();
+    }
+
+    function stepSocialSlide(delta) {
+      goToSocialSlide(currentSocialIdx + delta);
+    }
+
+    function handleSocialSlideClick(idx, imgSrc) {
+      if (idx === currentSocialIdx) {
+        openLightbox(imgSrc);
+      } else {
+        goToSocialSlide(idx);
+      }
+    }
+
+    function startSocialAutoplay() {
+      stopSocialAutoplay();
+      socialTimer = setInterval(() => {
+        currentSocialIdx = (currentSocialIdx + 1) % socialMeta.length;
+        renderSocialSlides();
+      }, 4500);
+    }
+
+    function stopSocialAutoplay() {
+      if (socialTimer) {
+        clearInterval(socialTimer);
+        socialTimer = null;
+      }
+    }
+
+    function resetSocialAutoplay() {
+      startSocialAutoplay();
+    }
+
+    // Touch swipe support on social stage
+    const socialStage = document.getElementById('socialStage');
+    const socialShowcase = document.getElementById('socialShowcase');
+    let touchStartX = 0;
+    socialStage.addEventListener('touchstart', e => {
+      touchStartX = e.changedTouches[0].screenX;
+      stopSocialAutoplay();
+    }, { passive: true });
+    socialStage.addEventListener('touchend', e => {
+      const diff = e.changedTouches[0].screenX - touchStartX;
+      if (Math.abs(diff) > 35) {
+        stepSocialSlide(diff < 0 ? 1 : -1);
+      } else {
+        startSocialAutoplay();
+      }
+    }, { passive: true });
+    socialShowcase.addEventListener('mouseenter', stopSocialAutoplay);
+    socialShowcase.addEventListener('mouseleave', startSocialAutoplay);
+
+    startSocialAutoplay();
   </script>
 
 </body>
