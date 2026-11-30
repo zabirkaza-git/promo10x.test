@@ -1,21 +1,26 @@
 <!DOCTYPE html>
 <html lang="ms" class="scroll-smooth">
+
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Promo 10x | Irfan Khairi – Promosi Perniagaan Di Media Sosial</title>
-  <meta name="description" content="Promo 10x – Perkenalkan produk dan perniagaan anda kepada lebih ramai pengguna media sosial melalui platform TikTok, Facebook dan Instagram Irfan Khairi.">
+  <meta name="description"
+    content="Promo 10x – Perkenalkan produk dan perniagaan anda kepada lebih ramai pengguna media sosial melalui platform TikTok, Facebook dan Instagram Irfan Khairi.">
 
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:title" content="Promo 10x | Irfan Khairi">
-  <meta property="og:description" content="Pilih pakej Promo 10x Bronze, Silver, Gold atau Pakej Platinum (Exclusive Product Review).">
+  <meta property="og:description"
+    content="Pilih pakej Promo 10x Bronze, Silver, Gold atau Pakej Platinum (Exclusive Product Review).">
   <meta property="og:image" content="asset/image/profil-ik.jpg">
 
   <!-- Google Fonts -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,700;1,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet">
 
   <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
@@ -34,7 +39,7 @@
           },
           colors: {
             burgundy: {
-              50:  '#FDF2F4',
+              50: '#FDF2F4',
               100: '#FCE7EB',
               200: '#F8D0D8',
               300: '#F2A9B8',
@@ -47,7 +52,7 @@
               950: '#2E0410',
             },
             champagne: {
-              50:  '#FBF9F5',
+              50: '#FBF9F5',
               100: '#F6F1E7',
               200: '#ECE0C8',
               300: '#DFC9A1',
@@ -60,7 +65,7 @@
           },
           boxShadow: {
             'burgundy': '0 20px 40px -15px rgba(114,19,48,0.25)',
-            'gold':     '0 15px 30px -10px rgba(209,176,119,0.35)',
+            'gold': '0 15px 30px -10px rgba(209,176,119,0.35)',
           }
         }
       }
@@ -71,41 +76,49 @@
     .hero-pattern {
       background-color: #4C0A1E;
       background-image:
-        radial-gradient(circle at 85% 15%, rgba(158,27,66,0.65) 0%, transparent 50%),
-        radial-gradient(circle at 15% 85%, rgba(209,176,119,0.15) 0%, transparent 45%);
+        radial-gradient(circle at 85% 15%, rgba(158, 27, 66, 0.65) 0%, transparent 50%),
+        radial-gradient(circle at 15% 85%, rgba(209, 176, 119, 0.15) 0%, transparent 45%);
     }
+
     .glass-card {
-      background: rgba(255,255,255,0.06);
+      background: rgba(255, 255, 255, 0.06);
       backdrop-filter: blur(12px);
       -webkit-backdrop-filter: blur(12px);
-      border: 1px solid rgba(255,255,255,0.12);
+      border: 1px solid rgba(255, 255, 255, 0.12);
     }
+
     .gold-gradient-text {
       background: linear-gradient(135deg, #F6F1E7 0%, #DFC9A1 50%, #C49A54 100%);
       -webkit-background-clip: text;
       -webkit-text-fill-color: transparent;
       background-clip: text;
     }
+
     .faq-answer {
       transition: max-height 0.35s ease-in-out, opacity 0.3s ease-in-out;
       max-height: 0;
       opacity: 0;
       overflow: hidden;
     }
+
     .faq-item.active .faq-answer {
       max-height: 500px;
       opacity: 1;
     }
+
     .faq-item.active .faq-icon {
       transform: rotate(180deg);
     }
+
     /* Mobile nav */
     #mobileMenu {
       display: none;
     }
+
     #mobileMenu.open {
       display: block;
     }
+
     /* Video lazy load */
     .video-wrap video {
       width: 100%;
@@ -113,23 +126,28 @@
       object-fit: cover;
       border-radius: inherit;
     }
+
     /* Poster lightbox */
     #lightbox {
       display: none;
     }
+
     #lightbox.show {
       display: flex;
     }
+
     /* Interactive 3D Social Slide Showcase */
     .social-stage {
       perspective: 1100px;
       height: 330px;
     }
+
     @media (min-width: 640px) {
       .social-stage {
         height: 360px;
       }
     }
+
     .social-slide {
       position: absolute;
       top: 50%;
@@ -139,11 +157,13 @@
       transform-origin: center center;
       will-change: transform, opacity;
     }
+
     @media (min-width: 640px) {
       .social-slide {
         width: 195px;
       }
     }
+
     .social-slide.is-active {
       transform: translate(-50%, -50%) scale(1) rotateY(0deg);
       opacity: 1;
@@ -151,6 +171,7 @@
       filter: drop-shadow(0 20px 30px rgba(0, 0, 0, 0.45));
       cursor: zoom-in;
     }
+
     .social-slide.is-prev {
       transform: translate(-112%, -50%) scale(0.78) rotateY(18deg);
       opacity: 0.48;
@@ -158,6 +179,7 @@
       filter: blur(0.4px) brightness(0.82);
       cursor: pointer;
     }
+
     .social-slide.is-next {
       transform: translate(12%, -50%) scale(0.78) rotateY(-18deg);
       opacity: 0.48;
@@ -165,10 +187,12 @@
       filter: blur(0.4px) brightness(0.82);
       cursor: pointer;
     }
+
     .social-slide.is-prev:hover,
     .social-slide.is-next:hover {
       opacity: 0.78;
     }
+
     .social-tab.active {
       background: linear-gradient(135deg, #ECE0C8 0%, #D1B077 100%);
       color: #2E0410;
@@ -183,46 +207,56 @@
   <!-- ═══════════════════════════════════
        ANNOUNCEMENT BAR
   ═══════════════════════════════════ -->
-  <div class="bg-burgundy-950 text-champagne-100 text-xs sm:text-sm py-2.5 px-4 text-center font-medium border-b border-burgundy-800/60">
+  <div
+    class="bg-burgundy-950 text-champagne-100 text-xs sm:text-sm py-2.5 px-4 text-center font-medium border-b border-burgundy-800/60">
     <div class="max-w-7xl mx-auto flex flex-wrap items-center justify-center gap-2">
-      <span class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-champagne-400 text-burgundy-950 uppercase tracking-wider">
+      <span
+        class="inline-flex items-center px-2 py-0.5 rounded-full text-xs font-bold bg-champagne-400 text-burgundy-950 uppercase tracking-wider">
         Slot Terhad
       </span>
-      <span>Promosi perniagaan anda kepada <strong class="text-champagne-300">4.2 Juta Followers</strong> Irfan Khairi — serendah RM53/post!</span>
-      <a href="#pakej" class="underline decoration-champagne-400 hover:text-champagne-300 font-semibold ml-1">Lihat Pakej &rarr;</a>
+      <span>Promosi perniagaan anda kepada <strong class="text-champagne-300">4.2 Juta Followers</strong> Irfan Khairi —
+        serendah RM53/post!</span>
+      <a href="#pakej" class="underline decoration-champagne-400 hover:text-champagne-300 font-semibold ml-1">Lihat
+        Pakej &rarr;</a>
     </div>
   </div>
 
   <!-- ═══════════════════════════════════
        STICKY NAVIGATION
   ═══════════════════════════════════ -->
-  <header id="navbar" class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-burgundy-100 transition-all">
+  <header id="navbar"
+    class="sticky top-0 z-40 bg-white/95 backdrop-blur-md border-b border-burgundy-100 transition-all">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between">
 
       <!-- Brand -->
       <a href="#utama" class="flex items-center gap-3 group">
-        <div class="w-10 h-10 rounded-xl bg-gradient-to-br from-burgundy-800 to-burgundy-950 flex items-center justify-center text-champagne-300 font-serif font-bold text-xl shadow-md group-hover:scale-105 transition-transform">IK</div>
+        <div
+          class="w-10 h-10 rounded-xl bg-gradient-to-br from-burgundy-800 to-burgundy-950 flex items-center justify-center text-champagne-300 font-serif font-bold text-xl shadow-md group-hover:scale-105 transition-transform">
+          IK</div>
         <div>
           <span class="block font-extrabold text-burgundy-900 tracking-tight text-lg leading-none">PROMO 10X</span>
-          <span class="block text-[11px] font-semibold text-burgundy-600 uppercase tracking-widest mt-0.5">Irfan Khairi Media</span>
+          <span class="block text-[11px] font-semibold text-burgundy-600 uppercase tracking-widest mt-0.5">Irfan Khairi
+            Media</span>
         </div>
       </a>
 
       <!-- Desktop Nav -->
       <nav class="hidden lg:flex items-center gap-6 text-sm font-semibold text-gray-700">
-        <a href="#utama"      class="hover:text-burgundy-800 transition-colors">Utama</a>
-        <a href="#apa-itu"   class="hover:text-burgundy-800 transition-colors">Apa Itu Promo 10x?</a>
-        <a href="#pakej"     class="hover:text-burgundy-800 transition-colors">Pilihan Pakej</a>
-        <a href="#video"     class="hover:text-burgundy-800 transition-colors">Contoh Promosi</a>
-        <a href="#faq"       class="hover:text-burgundy-800 transition-colors">FAQ</a>
+        <a href="#utama" class="hover:text-burgundy-800 transition-colors">Utama</a>
+        <a href="#apa-itu" class="hover:text-burgundy-800 transition-colors">Apa Itu Promo 10x?</a>
+        <a href="#pakej" class="hover:text-burgundy-800 transition-colors">Pilihan Pakej</a>
+        <a href="#video" class="hover:text-burgundy-800 transition-colors">Contoh Promosi</a>
+        <a href="#faq" class="hover:text-burgundy-800 transition-colors">FAQ</a>
         <a href="#tentang-ik" class="hover:text-burgundy-800 transition-colors">Tentang IK</a>
       </nav>
 
       <!-- CTA + Hamburger -->
       <div class="flex items-center gap-3">
-        <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi" target="_blank" rel="noopener noreferrer"
+        <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi"
+          target="_blank" rel="noopener noreferrer"
           class="hidden sm:inline-flex items-center gap-2 px-4 py-2.5 rounded-xl text-sm font-semibold text-burgundy-800 bg-burgundy-50 hover:bg-burgundy-100 border border-burgundy-200 transition-all">
           <i data-lucide="message-circle" class="w-4 h-4"></i>
+          <span>Tanya En. Islah</span>
           <span>Hubungi Kami</span>
         </a>
         <a href="#pakej"
@@ -242,16 +276,28 @@
     <!-- Mobile Menu -->
     <div id="mobileMenu" class="lg:hidden bg-white border-t border-burgundy-100">
       <div class="px-4 py-4 space-y-1">
-        <a href="#utama"       class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Utama</a>
-        <a href="#apa-itu"    class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Apa Itu Promo 10x?</a>
-        <a href="#pakej"      class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Pilihan Pakej</a>
-        <a href="#video"      class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Contoh Promosi</a>
-        <a href="#faq"        class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">FAQ</a>
-        <a href="#tentang-ik" class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Tentang IK</a>
+        <a href="#utama"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Utama</a>
+        <a href="#apa-itu"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Apa
+          Itu Promo 10x?</a>
+        <a href="#pakej"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Pilihan
+          Pakej</a>
+        <a href="#video"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Contoh
+          Promosi</a>
+        <a href="#faq"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">FAQ</a>
+        <a href="#tentang-ik"
+          class="block py-2.5 px-3 rounded-xl text-sm font-semibold text-gray-700 hover:bg-burgundy-50 hover:text-burgundy-800 transition-colors">Tentang
+          IK</a>
         <div class="pt-2 pb-1">
-          <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi" target="_blank" rel="noopener noreferrer"
+          <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi"
+            target="_blank" rel="noopener noreferrer"
             class="flex items-center justify-center gap-2 py-3 rounded-xl text-sm font-bold text-white bg-burgundy-800 hover:bg-burgundy-900 transition-colors">
             <i data-lucide="message-circle" class="w-4 h-4"></i>
+            WhatsApp En. Islah
             Hubungi Kami
           </a>
         </div>
@@ -264,15 +310,19 @@
   ═══════════════════════════════════ -->
   <section id="utama" class="hero-pattern relative overflow-hidden text-white pt-14 pb-20 lg:pt-20 lg:pb-28">
     <!-- Decorative rings -->
-    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-champagne-400/15 pointer-events-none"></div>
-    <div class="absolute -bottom-32 -left-32 w-[500px] h-[500px] rounded-full border border-burgundy-500/20 pointer-events-none"></div>
+    <div class="absolute -top-24 -right-24 w-96 h-96 rounded-full border border-champagne-400/15 pointer-events-none">
+    </div>
+    <div
+      class="absolute -bottom-32 -left-32 w-[500px] h-[500px] rounded-full border border-burgundy-500/20 pointer-events-none">
+    </div>
 
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
 
         <!-- Left: Copywriting -->
         <div class="lg:col-span-7 text-center lg:text-left">
-          <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundy-800/80 border border-champagne-400/30 text-champagne-200 text-xs sm:text-sm font-semibold mb-6">
+          <div
+            class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-burgundy-800/80 border border-champagne-400/30 text-champagne-200 text-xs sm:text-sm font-semibold mb-6">
             <span class="w-2 h-2 rounded-full bg-champagne-400 animate-ping"></span>
             <span>KEMPEN PENGIKLANAN EKSKLUSIF &mdash; SLOT TERHAD</span>
           </div>
@@ -283,15 +333,20 @@
           </h1>
 
           <p class="text-lg sm:text-xl text-burgundy-100/90 leading-relaxed mb-6 font-normal max-w-2xl mx-auto lg:mx-0">
-            Perkenalkan produk dan perniagaan anda kepada lebih ramai pengguna melalui platform media sosial Irfan Khairi dengan
-            <strong class="text-white underline decoration-champagne-400 underline-offset-4">4.2 juta followers</strong> — serendah <strong class="text-champagne-300">RM53 sahaja</strong> satu posting!
+            Perkenalkan produk dan perniagaan anda kepada lebih ramai pengguna melalui platform media sosial Irfan
+            Khairi dengan
+            <strong class="text-white underline decoration-champagne-400 underline-offset-4">4.2 juta followers</strong>
+            — serendah <strong class="text-champagne-300">RM53 sahaja</strong> satu posting!
           </p>
 
-          <div class="bg-burgundy-950/60 border border-burgundy-700/60 rounded-2xl p-4 sm:p-5 mb-8 text-left max-w-2xl mx-auto lg:mx-0">
+          <div
+            class="bg-burgundy-950/60 border border-burgundy-700/60 rounded-2xl p-4 sm:p-5 mb-8 text-left max-w-2xl mx-auto lg:mx-0">
             <p class="text-sm sm:text-base text-burgundy-100 leading-relaxed">
               <strong class="text-champagne-300">Adakah anda menjalankan perniagaan?</strong> War-warkan jenama anda di
-              <span class="font-semibold text-white">TikTok, Facebook dan Instagram</span> Irfan Khairi pada harga yang sangat jimat!
-              <span class="block mt-1.5 text-xs sm:text-sm text-burgundy-300 italic">(Influencer lain mengenakan bayaran beratus-ratus ringgit untuk satu post!)</span>
+              <span class="font-semibold text-white">TikTok, Facebook dan Instagram</span> Irfan Khairi pada harga yang
+              sangat jimat!
+              <span class="block mt-1.5 text-xs sm:text-sm text-burgundy-300 italic">(Influencer lain mengenakan bayaran
+                beratus-ratus ringgit untuk satu post!)</span>
             </p>
           </div>
 
@@ -302,15 +357,18 @@
               <span>Lihat Pilihan Pakej</span>
               <i data-lucide="sparkles" class="w-5 h-5"></i>
             </a>
-            <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20nak%20tanya%20tentang%20Promo%2010X%20IK" target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20nak%20tanya%20tentang%20Promo%2010X%20IK"
+              target="_blank" rel="noopener noreferrer"
               class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 transition-all">
               <i data-lucide="phone-call" class="w-4 h-4 text-champagne-300"></i>
+              <span>WhatsApp En. Islah</span>
               <span>Hubungi Kami</span>
             </a>
           </div>
 
           <!-- Trust Indicators -->
-          <div class="mt-8 pt-6 border-t border-burgundy-800/80 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-burgundy-200">
+          <div
+            class="mt-8 pt-6 border-t border-burgundy-800/80 flex flex-wrap items-center justify-center lg:justify-start gap-x-6 gap-y-2 text-xs sm:text-sm text-burgundy-200">
             <div class="flex items-center gap-1.5">
               <i data-lucide="shield-check" class="w-4 h-4 text-champagne-400"></i>
               <span>Jaminan 100% Wang Dikembalikan Jika Tidak Layak</span>
@@ -325,7 +383,8 @@
         <!-- Right: Interactive Social Proof Carousel Card -->
         <div class="lg:col-span-5">
           <div id="socialShowcase" class="glass-card rounded-3xl p-5 sm:p-7 shadow-2xl relative">
-            <div class="absolute -top-4 right-6 bg-champagne-400 text-burgundy-950 text-xs font-extrabold px-4 py-1.5 rounded-full shadow-lg uppercase tracking-wider">
+            <div
+              class="absolute -top-4 right-6 bg-champagne-400 text-burgundy-950 text-xs font-extrabold px-4 py-1.5 rounded-full shadow-lg uppercase tracking-wider">
               4.2+ Juta Gabungan Followers
             </div>
 
@@ -338,11 +397,13 @@
               <div class="min-w-0">
                 <div class="flex items-center gap-1.5">
                   <h2 class="font-bold text-lg sm:text-xl text-white">Irfan Khairi</h2>
-                  <span class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sky-500 text-white text-[10px] shrink-0">
+                  <span
+                    class="inline-flex items-center justify-center w-5 h-5 rounded-full bg-sky-500 text-white text-[10px] shrink-0">
                     <i data-lucide="check" class="w-3 h-3 stroke-[3]"></i>
                   </span>
                 </div>
-                <p class="text-xs sm:text-sm text-burgundy-200 truncate">Pakar Perniagaan Internet &amp; Mentor Usahawan</p>
+                <p class="text-xs sm:text-sm text-burgundy-200 truncate">Pakar Perniagaan Internet &amp; Mentor Usahawan
+                </p>
               </div>
             </div>
 
@@ -350,17 +411,26 @@
             <div class="grid grid-cols-3 gap-2 mb-4" role="tablist" aria-label="Platform Media Sosial Irfan Khairi">
               <button type="button" onclick="goToSocialSlide(0)" data-tab="0" role="tab" aria-selected="true"
                 class="social-tab active flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
-                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
+                  <path
+                    d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                </svg>
                 <span>TikTok</span>
               </button>
               <button type="button" onclick="goToSocialSlide(1)" data-tab="1" role="tab" aria-selected="false"
                 class="social-tab flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
-                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
+                  <path
+                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                </svg>
                 <span>Facebook</span>
               </button>
               <button type="button" onclick="goToSocialSlide(2)" data-tab="2" role="tab" aria-selected="false"
                 class="social-tab flex items-center justify-center gap-1.5 py-2 px-2.5 rounded-xl text-xs font-bold border border-white/15 bg-burgundy-950/60 text-white/80 hover:text-white transition-all cursor-pointer">
-                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+                <svg class="w-3.5 h-3.5 fill-current shrink-0" viewBox="0 0 24 24">
+                  <path
+                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+                </svg>
                 <span>Instagram</span>
               </button>
             </div>
@@ -368,30 +438,45 @@
             <!-- 3D Phone Mockup Stage -->
             <div class="relative social-stage overflow-hidden select-none" id="socialStage">
               <!-- Slide 0: TikTok -->
-              <div class="social-slide is-active" data-slide="0" onclick="handleSocialSlideClick(0, 'asset/image/tiktok.png')">
+              <div class="social-slide is-active" data-slide="0"
+                onclick="handleSocialSlideClick(0, 'asset/image/tiktok.png')">
                 <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
-                  <img src="asset/image/tiktok.png" alt="Profil TikTok Irfan Khairi (2.0 Juta Followers)" class="w-full h-auto rounded-[20px] block">
-                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                  <img src="asset/image/tiktok.png" alt="Profil TikTok Irfan Khairi (2.3M Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <img src="asset/image/tiktok.png" alt="Profil TikTok Irfan Khairi (2.0 Juta Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <span
+                    class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
                     <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
                   </span>
                 </div>
               </div>
 
               <!-- Slide 1: Facebook -->
-              <div class="social-slide is-next" data-slide="1" onclick="handleSocialSlideClick(1, 'asset/image/facebook.png')">
+              <div class="social-slide is-next" data-slide="1"
+                onclick="handleSocialSlideClick(1, 'asset/image/facebook.png')">
                 <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
-                  <img src="asset/image/facebook.png" alt="Profil Facebook Irfan Khairi (1.3 Juta Followers)" class="w-full h-auto rounded-[20px] block">
-                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                  <img src="asset/image/facebook.png" alt="Profil Facebook Irfan Khairi (1.4M Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <img src="asset/image/facebook.png" alt="Profil Facebook Irfan Khairi (1.3 Juta Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <span
+                    class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
                     <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
                   </span>
                 </div>
               </div>
 
               <!-- Slide 2: Instagram -->
-              <div class="social-slide is-prev" data-slide="2" onclick="handleSocialSlideClick(2, 'asset/image/instagram.png')">
+              <div class="social-slide is-prev" data-slide="2"
+                onclick="handleSocialSlideClick(2, 'asset/image/instagram.png')">
                 <div class="rounded-[26px] bg-white p-1.5 shadow-2xl border-2 border-champagne-400/50 relative group">
-                  <img src="asset/image/instagram.png" alt="Profil Instagram Irfan Khairi (428,000+ Followers)" class="w-full h-auto rounded-[20px] block">
-                  <span class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
+                  <img src="asset/image/instagram.png" alt="Profil Instagram Irfan Khairi (431K Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <img src="asset/image/instagram.png" alt="Profil Instagram Irfan Khairi (428,000+ Followers)"
+                    class="w-full h-auto rounded-[20px] block">
+                  <span
+                    class="slide-zoom-hint opacity-0 group-hover:opacity-100 transition-opacity absolute bottom-3 left-1/2 -translate-x-1/2 bg-burgundy-950/90 text-champagne-200 text-[10px] font-bold px-2.5 py-1 rounded-full whitespace-nowrap pointer-events-none flex items-center gap-1">
                     <i data-lucide="zoom-in" class="w-3 h-3"></i> Besarkan
                   </span>
                 </div>
@@ -409,18 +494,29 @@
             </div>
 
             <!-- Active Slide Dynamic Stats Bar -->
-            <div class="mt-3 bg-burgundy-950/75 border border-white/10 rounded-2xl p-3.5 flex items-center justify-between gap-3">
+            <div
+              class="mt-3 bg-burgundy-950/75 border border-white/10 rounded-2xl p-3.5 flex items-center justify-between gap-3">
               <div class="flex items-center gap-3 min-w-0">
-                <div id="socialStatIcon" class="w-10 h-10 rounded-xl bg-black border border-white/15 flex items-center justify-center text-white shrink-0">
-                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+                <div id="socialStatIcon"
+                  class="w-10 h-10 rounded-xl bg-black border border-white/15 flex items-center justify-center text-white shrink-0">
+                  <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+                    <path
+                      d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+                  </svg>
                 </div>
                 <div class="min-w-0">
+                  <p id="socialStatTitle" class="font-bold text-white text-sm sm:text-base truncate">TikTok Official</p>
+                  <p id="socialStatHandle" class="text-xs text-burgundy-200 truncate">@irfan.khairi &bull; 90.7M Likes
+                  </p>
                   <p id="socialStatTitle" class="font-bold text-white text-sm sm:text-base truncate">TikTok</p>
                   <p id="socialStatHandle" class="text-xs text-burgundy-200 truncate">@irfankhairi</p>
                 </div>
               </div>
               <div class="text-right shrink-0">
-                <span id="socialStatCount" class="block text-lg sm:text-xl font-extrabold text-champagne-300 leading-tight">2.0 Juta</span>
+                <span id="socialStatCount"
+                  class="block text-lg sm:text-xl font-extrabold text-champagne-300 leading-tight">2.3 JUTA*</span>
+                <span id="socialStatCount"
+                  class="block text-lg sm:text-xl font-extrabold text-champagne-300 leading-tight">2.0 Juta</span>
                 <span class="text-[10px] uppercase tracking-wider text-burgundy-300 font-semibold">Followers</span>
               </div>
             </div>
@@ -436,7 +532,10 @@
             </div>
 
             <div class="mt-3.5 pt-3 border-t border-white/10 text-center">
-              <p class="text-[11px] sm:text-xs text-burgundy-300">Disemak: November 2026 &bull; Klik paparan untuk besarkan.</p>
+              <p class="text-[11px] sm:text-xs text-burgundy-300">*Angka perlu disahkan sebelum penerbitan. Klik telefon
+                untuk besarkan paparan.</p>
+              <p class="text-[11px] sm:text-xs text-burgundy-300">Disemak: November 2026 &bull; Klik paparan untuk
+                besarkan.</p>
             </div>
           </div>
         </div>
@@ -451,42 +550,60 @@
   <section id="apa-itu" class="py-16 bg-white border-b border-burgundy-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Kenapa Promo 10X?</span>
+        <span
+          class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Kenapa
+          Promo 10X?</span>
         <h2 class="text-2xl sm:text-4xl font-extrabold text-burgundy-950 mt-3 mb-4">
           Apa Itu Promo 10x?
         </h2>
         <p class="text-gray-600 text-base sm:text-lg">
-          Promo 10x ialah perkhidmatan promosi yang membantu memperkenalkan produk dan perniagaan anda melalui platform media sosial <strong>Stories</strong> di Instagram, Facebook dan TikTok Irfan Khairi.
+          Promo 10x ialah perkhidmatan promosi yang membantu memperkenalkan produk dan perniagaan anda melalui platform
+          media sosial <strong>Stories</strong> di Instagram, Facebook dan TikTok Irfan Khairi.
         </p>
       </div>
 
       <div class="grid md:grid-cols-3 gap-8">
         <div class="bg-cream rounded-3xl p-7 border border-burgundy-100 hover:shadow-burgundy transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+          <div
+            class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+            <i data-lucide="eye" class="w-6 h-6"></i>
             <i data-lucide="globe" class="w-6 h-6"></i>
           </div>
+          <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Meningkatkan Keterlihatan</h3>
           <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Memperluas Jangkauan Perniagaan</h3>
           <p class="text-gray-600 text-sm leading-relaxed">
+            Membantu lebih ramai orang mengenali produk dan perniagaan anda melalui audiens aktif Irfan Khairi.
             Membantu produk dan perniagaan anda dikenali oleh lebih ramai pengguna melalui audiens aktif Irfan Khairi.
           </p>
         </div>
 
         <div class="bg-cream rounded-3xl p-7 border border-burgundy-100 hover:shadow-burgundy transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+          <div
+            class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+            <i data-lucide="users" class="w-6 h-6"></i>
             <i data-lucide="megaphone" class="w-6 h-6"></i>
           </div>
+          <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Menarik Pelanggan Baharu</h3>
           <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Membina Kesedaran Jenama</h3>
           <p class="text-gray-600 text-sm leading-relaxed">
-            Memperkenalkan jenama anda kepada audiens yang lebih luas melalui kandungan promosi di platform media sosial.
+            Memperkenalkan perniagaan kepada jutaan pengguna media sosial yang aktif dan berminat dalam dunia
+            perniagaan.
+            Memperkenalkan jenama anda kepada audiens yang lebih luas melalui kandungan promosi di platform media
+            sosial.
           </p>
         </div>
 
         <div class="bg-cream rounded-3xl p-7 border border-burgundy-100 hover:shadow-burgundy transition-all">
-          <div class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+          <div
+            class="w-12 h-12 rounded-2xl bg-burgundy-800 text-champagne-300 flex items-center justify-center mb-5 shadow-md">
+            <i data-lucide="trending-up" class="w-6 h-6"></i>
             <i data-lucide="sparkles" class="w-6 h-6"></i>
           </div>
+          <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Meningkatkan Pendedahan Produk</h3>
           <h3 class="text-xl font-bold text-burgundy-950 mb-2.5">Menonjolkan Produk Anda</h3>
           <p class="text-gray-600 text-sm leading-relaxed">
+            Membantu produk anda mendapat perhatian melalui kandungan promosi di tiga platform utama serentak — serendah
+            RM53/post.
             Menampilkan produk atau perkhidmatan anda di tiga platform utama serentak — serendah RM53/post.
           </p>
         </div>
@@ -494,25 +611,38 @@
 
       <!-- How It Works -->
       <div class="mt-14 bg-cream rounded-3xl p-8 sm:p-10 border border-burgundy-100">
-        <h3 class="text-xl sm:text-2xl font-extrabold text-burgundy-950 text-center mb-8">Bagaimana Cara Ia Berfungsi?</h3>
+        <h3 class="text-xl sm:text-2xl font-extrabold text-burgundy-950 text-center mb-8">Bagaimana Cara Ia Berfungsi?
+        </h3>
         <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-6">
           <div class="text-center">
-            <div class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">1</div>
+            <div
+              class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">
+              1</div>
             <h4 class="font-bold text-burgundy-950 mb-1">Pilih Pakej</h4>
-            <p class="text-xs text-gray-600">Pilih pakej Bronze, Silver, Gold atau Platinum mengikut bajet dan keperluan anda.</p>
+            <p class="text-xs text-gray-600">Pilih pakej Bronze, Silver, Gold atau Platinum mengikut bajet dan keperluan
+              anda.</p>
           </div>
           <div class="text-center">
-            <div class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">2</div>
+            <div
+              class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">
+              2</div>
             <h4 class="font-bold text-burgundy-950 mb-1">Buat Pembayaran</h4>
             <p class="text-xs text-gray-600">Bayar melalui OnPay. Wakil kami akan menghubungi anda dalam 24 jam.</p>
           </div>
           <div class="text-center">
-            <div class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">3</div>
+            <div
+              class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">
+              3</div>
             <h4 class="font-bold text-burgundy-950 mb-1">Hantar Bahan Iklan</h4>
-            <p class="text-xs text-gray-600">Sediakan dan hantar poster promosi anda sendiri berformat 1080×1920px (Stories).</p>
+            <p class="text-xs text-gray-600">Sediakan poster/video berformat 1080×1920px. Tiada design? Kami boleh bantu
+              (+RM150).</p>
+            <p class="text-xs text-gray-600">Sediakan dan hantar poster promosi anda sendiri berformat 1080×1920px
+              (Stories).</p>
           </div>
           <div class="text-center">
-            <div class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">4</div>
+            <div
+              class="w-12 h-12 rounded-full bg-burgundy-800 text-white font-extrabold text-lg flex items-center justify-center mx-auto mb-4">
+              4</div>
             <h4 class="font-bold text-burgundy-950 mb-1">Promosi Disiarkan</h4>
             <p class="text-xs text-gray-600">Iklan anda tersiar di Stories IK mengikut jadual yang telah disepakati.</p>
           </div>
@@ -527,10 +657,13 @@
   <section id="pakej" class="py-20 bg-cream relative">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-14">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-800 bg-burgundy-100 px-3.5 py-1.5 rounded-full">Pilih Pakej Anda</span>
+        <span
+          class="text-xs font-extrabold uppercase tracking-widest text-burgundy-800 bg-burgundy-100 px-3.5 py-1.5 rounded-full">Pilih
+          Pakej Anda</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-burgundy-950 mt-4 mb-4">Pakej Pengiklanan Promo 10X</h2>
         <p class="text-gray-600 text-base sm:text-lg">
-          Kami mencadangkan <strong>Pakej Gold</strong> untuk mendapat promosi maksima pada kadar paling jimat (<span class="text-burgundy-800 font-bold">RM53.33 / post</span>).
+          Kami mencadangkan <strong>Pakej Gold</strong> untuk mendapat promosi maksima pada kadar paling jimat (<span
+            class="text-burgundy-800 font-bold">RM53.33 / post</span>).
         </p>
       </div>
 
@@ -538,11 +671,13 @@
       <div class="grid sm:grid-cols-2 xl:grid-cols-4 gap-6 items-stretch">
 
         <!-- BRONZE -->
-        <div class="bg-white rounded-3xl border border-orange-100 shadow-sm hover:shadow-xl transition-all flex flex-col overflow-hidden">
+        <div
+          class="bg-white rounded-3xl border border-orange-100 shadow-sm hover:shadow-xl transition-all flex flex-col overflow-hidden">
           <div class="bg-orange-50 px-6 py-5 border-b border-orange-100">
             <span class="text-xs font-extrabold uppercase tracking-wider text-orange-700">Budget Promo</span>
             <div class="flex items-center gap-2 mt-1">
-              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-orange-400 to-amber-600 flex items-center justify-center">
+              <div
+                class="w-8 h-8 rounded-full bg-gradient-to-br from-orange-400 to-amber-600 flex items-center justify-center">
                 <i data-lucide="medal" class="w-4 h-4 text-white"></i>
               </div>
               <h3 class="text-2xl font-extrabold text-gray-900">Bronze</h3>
@@ -557,13 +692,15 @@
           <div class="p-6 flex-1 flex flex-col justify-between">
             <ul class="space-y-3 mb-8 text-sm text-gray-700">
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span><strong>5x</strong> Instagram Stories</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span><strong>5x</strong> Facebook Stories</span>
@@ -575,7 +712,8 @@
                 <span>Tiada TikTok Stories</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-orange-100 text-orange-700 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Pilih tarikh siaran sendiri</span>
@@ -583,18 +721,20 @@
             </ul>
             <a href="https://irfankhairi.onpay.my/order/form/promo10xik" target="_blank" rel="noopener noreferrer"
               class="w-full py-3.5 px-6 rounded-2xl font-bold text-orange-800 bg-orange-100 hover:bg-orange-700 hover:text-white transition-all flex items-center justify-center gap-2 text-sm">
-              <span>TEMPAH SEKARANG</span>
+              <span>TEMPAH PAKEJ BRONZE </span>
               <i data-lucide="arrow-right" class="w-4 h-4"></i>
             </a>
           </div>
         </div>
 
         <!-- SILVER -->
-        <div class="bg-white rounded-3xl border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col overflow-hidden">
+        <div
+          class="bg-white rounded-3xl border border-slate-200 shadow-md hover:shadow-xl transition-all flex flex-col overflow-hidden">
           <div class="bg-slate-50 px-6 py-5 border-b border-slate-200">
             <span class="text-xs font-extrabold uppercase tracking-wider text-slate-600">Super Promo</span>
             <div class="flex items-center gap-2 mt-1">
-              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-slate-300 to-slate-500 flex items-center justify-center">
+              <div
+                class="w-8 h-8 rounded-full bg-gradient-to-br from-slate-300 to-slate-500 flex items-center justify-center">
                 <i data-lucide="medal" class="w-4 h-4 text-white"></i>
               </div>
               <h3 class="text-2xl font-extrabold text-gray-900">Silver</h3>
@@ -642,15 +782,18 @@
         </div>
 
         <!-- GOLD (FEATURED) -->
-        <div class="bg-gradient-to-b from-burgundy-900 to-burgundy-950 text-white rounded-3xl border-2 border-champagne-400 shadow-burgundy flex flex-col overflow-hidden relative xl:-translate-y-4">
+        <div
+          class="bg-gradient-to-b from-burgundy-900 to-burgundy-950 text-white rounded-3xl border-2 border-champagne-400 shadow-burgundy flex flex-col overflow-hidden relative xl:-translate-y-4">
           <!-- Popular ribbon -->
-          <div class="bg-gradient-to-r from-champagne-300 via-champagne-400 to-champagne-300 text-burgundy-950 text-center py-1.5 text-xs font-extrabold uppercase tracking-widest">
+          <div
+            class="bg-gradient-to-r from-champagne-300 via-champagne-400 to-champagne-300 text-burgundy-950 text-center py-1.5 text-xs font-extrabold uppercase tracking-widest">
             ★ Paling Popular &amp; Nilai Terbaik ★
           </div>
           <div class="px-6 py-5 border-b border-burgundy-800">
             <span class="text-xs font-extrabold uppercase tracking-wider text-champagne-300">Power Promo!</span>
             <div class="flex items-center gap-2 mt-1">
-              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-500 flex items-center justify-center">
+              <div
+                class="w-8 h-8 rounded-full bg-gradient-to-br from-champagne-300 to-champagne-500 flex items-center justify-center">
                 <i data-lucide="crown" class="w-4 h-4 text-burgundy-950"></i>
               </div>
               <h3 class="text-2xl font-extrabold text-white">Gold</h3>
@@ -665,25 +808,29 @@
           <div class="p-6 flex-1 flex flex-col justify-between">
             <ul class="space-y-3 mb-8 text-sm text-burgundy-100">
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span><strong class="text-white">10x</strong> Instagram Stories</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span><strong class="text-white">10x</strong> Facebook Stories</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span><strong class="text-white">10x</strong> TikTok Stories (Capaian Maksima)</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-champagne-400 text-burgundy-950 flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Keutamaan pemilihan tarikh siaran</span>
@@ -698,14 +845,17 @@
         </div>
 
         <!-- PLATINUM (EXCLUSIVE) -->
-        <div class="bg-gradient-to-b from-[#2D1B5A] to-[#1A0F38] text-white rounded-3xl border-2 border-[#B8A9CC] shadow-2xl flex flex-col overflow-hidden relative">
-          <div class="bg-gradient-to-r from-[#B8A9CC] via-[#D4C8E8] to-[#B8A9CC] text-[#2D1B5A] text-center py-1.5 text-xs font-extrabold uppercase tracking-widest">
+        <div
+          class="bg-gradient-to-b from-[#2D1B5A] to-[#1A0F38] text-white rounded-3xl border-2 border-[#B8A9CC] shadow-2xl flex flex-col overflow-hidden relative">
+          <div
+            class="bg-gradient-to-r from-[#B8A9CC] via-[#D4C8E8] to-[#B8A9CC] text-[#2D1B5A] text-center py-1.5 text-xs font-extrabold uppercase tracking-widest">
             ★ Pakej Eksklusif ★
           </div>
           <div class="px-6 py-5 border-b border-[#4A3570]">
             <span class="text-xs font-extrabold uppercase tracking-wider text-[#D4C8E8]">Exclusive Review</span>
             <div class="flex items-center gap-2 mt-1">
-              <div class="w-8 h-8 rounded-full bg-gradient-to-br from-[#B8A9CC] to-[#8B6BB0] flex items-center justify-center">
+              <div
+                class="w-8 h-8 rounded-full bg-gradient-to-br from-[#B8A9CC] to-[#8B6BB0] flex items-center justify-center">
                 <i data-lucide="gem" class="w-4 h-4 text-white"></i>
               </div>
               <h3 class="text-2xl font-extrabold text-white">Platinum</h3>
@@ -718,31 +868,36 @@
           <div class="p-6 flex-1 flex flex-col justify-between">
             <ul class="space-y-3 mb-8 text-sm text-[#C5B8D8]">
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Produk direview oleh Irfan Khairi sendiri</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Video review berdurasi 1 minit</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Diposting di TikTok IK</span>
               </li>
               <li class="flex items-center gap-3">
-                <div class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
+                <div
+                  class="w-5 h-5 rounded-full bg-[#B8A9CC]/30 text-[#D4C8E8] flex items-center justify-center shrink-0">
                   <i data-lucide="check" class="w-3.5 h-3.5 stroke-[3]"></i>
                 </div>
                 <span>Diposting di Instagram &amp; Facebook IK</span>
               </li>
             </ul>
-            <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Pakej%20Platinum%20(Product%20Review)%20Irfan%20Khairi" target="_blank" rel="noopener noreferrer"
+            <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Pakej%20Platinum%20(Product%20Review)%20Irfan%20Khairi"
+              target="_blank" rel="noopener noreferrer"
               class="w-full py-3.5 px-6 rounded-2xl font-bold text-[#2D1B5A] bg-gradient-to-r from-[#C5B8D8] via-[#D4C8E8] to-[#C5B8D8] hover:from-white hover:to-[#C5B8D8] transition-all flex items-center justify-center gap-2 text-sm shadow-lg">
               <i data-lucide="message-circle" class="w-4 h-4"></i>
               <span>HUBUNGI UNTUK MAKLUMAT LANJUT</span>
@@ -754,7 +909,10 @@
 
       <!-- Footnote -->
       <p class="text-center text-xs sm:text-sm text-gray-500 mt-10 max-w-2xl mx-auto">
-        *Slot adalah terhad. <strong>First come, first serve.</strong> Sekiranya penuh, kempen akan ditutup serta-merta. Pelanggan bertanggungjawab menyediakan poster promosi mereka sendiri (saiz 1080×1920px).
+        *Slot adalah terhad. <strong>First come, first serve.</strong> Sekiranya penuh, kempen akan ditutup serta-merta.
+        Semua harga tidak termasuk kos design (+RM150 jika diperlukan).
+        *Slot adalah terhad. <strong>First come, first serve.</strong> Sekiranya penuh, kempen akan ditutup serta-merta.
+        Pelanggan bertanggungjawab menyediakan poster promosi mereka sendiri (saiz 1080×1920px).
       </p>
     </div>
   </section>
@@ -765,19 +923,22 @@
   <section id="video" class="py-20 bg-white border-t border-burgundy-100">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center max-w-3xl mx-auto mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Contoh Promosi</span>
+        <span
+          class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Contoh
+          Promosi</span>
         <h2 class="text-2xl sm:text-4xl font-extrabold text-burgundy-950 mt-3 mb-4">Lihat Hasil Promosi Kami</h2>
-        <p class="text-gray-600 text-base sm:text-lg">Contoh video dan poster promosi klien yang telah berjaya melalui platform Irfan Khairi.</p>
+        <p class="text-gray-600 text-base sm:text-lg">Contoh video dan poster promosi klien yang telah berjaya melalui
+          platform Irfan Khairi.</p>
       </div>
 
       <!-- Videos -->
       <div class="grid sm:grid-cols-3 gap-6 mb-10">
 
         <!-- Video 1: Public Gold -->
-        <div class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
+        <div
+          class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
           <div class="relative video-wrap aspect-[9/16] bg-burgundy-950 rounded-t-2xl overflow-hidden">
-            <video preload="metadata" controls playsinline
-              class="w-full h-full object-cover">
+            <video preload="metadata" controls playsinline class="w-full h-full object-cover">
               <source src="asset/video/public-gold-video.mp4#t=0.5" type="video/mp4">
             </video>
           </div>
@@ -786,19 +947,23 @@
               <span class="text-[10px] font-bold uppercase tracking-wider text-burgundy-600">PRODUK</span>
               <p class="font-bold text-burgundy-950 text-sm mt-0.5">Public Gold</p>
             </div>
-            <a href="https://www.tiktok.com/@irfan.khairi/video/7303041066591112449" target="_blank" rel="noopener noreferrer"
+            <a href="https://www.tiktok.com/@irfan.khairi/video/7303041066591112449" target="_blank"
+              rel="noopener noreferrer"
               class="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-700 border border-gray-200 hover:border-burgundy-700 hover:text-burgundy-800 px-3 py-1.5 rounded-full transition-colors">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
               Tonton di TikTok
             </a>
           </div>
         </div>
 
         <!-- Video 2 -->
-        <div class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
+        <div
+          class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
           <div class="relative video-wrap aspect-[9/16] bg-burgundy-950 rounded-t-2xl overflow-hidden">
-            <video preload="metadata" controls playsinline
-              class="w-full h-full object-cover">
+            <video preload="metadata" controls playsinline class="w-full h-full object-cover">
               <source src="asset/video/vid2.mp4#t=0.5" type="video/mp4">
             </video>
           </div>
@@ -809,17 +974,20 @@
             </div>
             <a href="https://vt.tiktok.com/ZSsje3Kwb/" target="_blank" rel="noopener noreferrer"
               class="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-700 border border-gray-200 hover:border-burgundy-700 hover:text-burgundy-800 px-3 py-1.5 rounded-full transition-colors">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
               Tonton di TikTok
             </a>
           </div>
         </div>
 
         <!-- Video 3 -->
-        <div class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
+        <div
+          class="bg-cream rounded-2xl overflow-hidden border border-burgundy-100 shadow-sm hover:shadow-burgundy transition-all">
           <div class="relative video-wrap aspect-[9/16] bg-burgundy-950 rounded-t-2xl overflow-hidden">
-            <video preload="metadata" controls playsinline
-              class="w-full h-full object-cover">
+            <video preload="metadata" controls playsinline class="w-full h-full object-cover">
               <source src="asset/video/vid3.mp4#t=0.5" type="video/mp4">
             </video>
           </div>
@@ -830,7 +998,10 @@
             </div>
             <a href="https://vt.tiktok.com/ZSsjjHAtm/" target="_blank" rel="noopener noreferrer"
               class="inline-flex items-center gap-1.5 text-xs font-semibold text-gray-700 border border-gray-200 hover:border-burgundy-700 hover:text-burgundy-800 px-3 py-1.5 rounded-full transition-colors">
-              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>
+              <svg class="w-3.5 h-3.5 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z" />
+              </svg>
               Tonton di TikTok
             </a>
           </div>
@@ -838,64 +1009,168 @@
 
       </div>
 
+      <!-- Design Posters Section -->
       <!-- Customer Posters Section -->
       <div class="mt-14">
+        <h3 class="text-xl sm:text-2xl font-extrabold text-burgundy-950 text-center mb-8">Design Poster Pelanggan
+          Promo10x</h3>
         <div class="text-center max-w-2xl mx-auto mb-8">
           <h3 class="text-xl sm:text-2xl font-extrabold text-burgundy-950">Contoh Poster Pelanggan Promo10X</h3>
-          <p class="text-sm sm:text-base text-gray-600 mt-2">Poster promosi yang direka sendiri oleh pelanggan dan dipromosikan melalui platform media sosial Irfan Khairi.</p>
+          <p class="text-sm sm:text-base text-gray-600 mt-2">Poster promosi yang direka sendiri oleh pelanggan dan
+            dipromosikan melalui platform media sosial Irfan Khairi.</p>
         </div>
         <div id="poster-grid" class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-4 gap-4">
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster1.png')">
-            <img src="asset/image/design-poster1.png" alt="Contoh Poster Pelanggan 1" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster2.jpeg')">
-            <img src="asset/image/design-poster2.jpeg" alt="Contoh Poster Pelanggan 2" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster3.jpeg')">
-            <img src="asset/image/design-poster3.jpeg" alt="Contoh Poster Pelanggan 3" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster4.jpeg')">
-            <img src="asset/image/design-poster4.jpeg" alt="Contoh Poster Pelanggan 4" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster5.jpeg')">
-            <img src="asset/image/design-poster5.jpeg" alt="Contoh Poster Pelanggan 5" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster6.jpeg')">
-            <img src="asset/image/design-poster6.jpeg" alt="Contoh Poster Pelanggan 6" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <div class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs" onclick="openLightbox('asset/image/design-poster7.jpeg')">
-            <img src="asset/image/design-poster7.jpeg" alt="Contoh Poster Pelanggan 7" class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300" loading="lazy">
-            <div class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
-              <i data-lucide="zoom-in" class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
-            </div>
-          </div>
-          <!-- CTA card -->
-          <div class="rounded-2xl border-2 border-dashed border-burgundy-200 aspect-[9/16] flex flex-col items-center justify-center text-center p-4 bg-burgundy-50 hover:bg-burgundy-100 transition-colors cursor-pointer" onclick="document.getElementById('pakej').scrollIntoView({behavior:'smooth'})">
-            <i data-lucide="plus-circle" class="w-10 h-10 text-burgundy-600 mb-3"></i>
-            <p class="text-sm font-bold text-burgundy-800">Jadikan perniagaan anda yang seterusnya!</p>
-            <span class="text-xs text-burgundy-600 mt-1">Lihat Pakej &rarr;</span>
-          </div>
-        </div>
-      </div>
-    </div>
+          <div
+            class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+            onclick="openLightbox('asset/image/design-poster1.png')">
+            <img src="asset/image/design-poster1.png" alt="Design Poster 1"
+              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300" loading="lazy">
+            <div
+              class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+              <div
+                class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                onclick="openLightbox('asset/image/design-poster1.png')">
+                <img src="asset/image/design-poster1.png" alt="Contoh Poster Pelanggan 1"
+                  class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                  loading="lazy">
+                <div
+                  class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                  <i data-lucide="zoom-in"
+                    class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                </div>
+              </div>
+              <div
+                class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                onclick="openLightbox('asset/image/design-poster2.jpeg')">
+                <img src="asset/image/design-poster2.jpeg" alt="Design Poster 2"
+                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                  loading="lazy">
+                <div
+                  class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                  <div
+                    class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                    onclick="openLightbox('asset/image/design-poster2.jpeg')">
+                    <img src="asset/image/design-poster2.jpeg" alt="Contoh Poster Pelanggan 2"
+                      class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                      loading="lazy">
+                    <div
+                      class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                      <i data-lucide="zoom-in"
+                        class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                    </div>
+                  </div>
+                  <div
+                    class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                    onclick="openLightbox('asset/image/design-poster3.jpeg')">
+                    <img src="asset/image/design-poster3.jpeg" alt="Design Poster 3"
+                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                      loading="lazy">
+                    <div
+                      class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                      <div
+                        class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                        onclick="openLightbox('asset/image/design-poster3.jpeg')">
+                        <img src="asset/image/design-poster3.jpeg" alt="Contoh Poster Pelanggan 3"
+                          class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                          loading="lazy">
+                        <div
+                          class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                          <i data-lucide="zoom-in"
+                            class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                        </div>
+                      </div>
+                      <div
+                        class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                        onclick="openLightbox('asset/image/design-poster4.jpeg')">
+                        <img src="asset/image/design-poster4.jpeg" alt="Design Poster 4"
+                          class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                          loading="lazy">
+                        <div
+                          class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                          <div
+                            class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                            onclick="openLightbox('asset/image/design-poster4.jpeg')">
+                            <img src="asset/image/design-poster4.jpeg" alt="Contoh Poster Pelanggan 4"
+                              class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                              loading="lazy">
+                            <div
+                              class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                              <i data-lucide="zoom-in"
+                                class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                            </div>
+                          </div>
+                          <div
+                            class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                            onclick="openLightbox('asset/image/design-poster5.jpeg')">
+                            <img src="asset/image/design-poster5.jpeg" alt="Design Poster 5"
+                              class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                              loading="lazy">
+                            <div
+                              class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                              <div
+                                class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                                onclick="openLightbox('asset/image/design-poster5.jpeg')">
+                                <img src="asset/image/design-poster5.jpeg" alt="Contoh Poster Pelanggan 5"
+                                  class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                                  loading="lazy">
+                                <div
+                                  class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                                  <i data-lucide="zoom-in"
+                                    class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                                </div>
+                              </div>
+                              <div
+                                class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                                onclick="openLightbox('asset/image/design-poster6.jpeg')">
+                                <img src="asset/image/design-poster6.jpeg" alt="Design Poster 6"
+                                  class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                  loading="lazy">
+                                <div
+                                  class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                                  <div
+                                    class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                                    onclick="openLightbox('asset/image/design-poster6.jpeg')">
+                                    <img src="asset/image/design-poster6.jpeg" alt="Contoh Poster Pelanggan 6"
+                                      class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                                      loading="lazy">
+                                    <div
+                                      class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                                      <i data-lucide="zoom-in"
+                                        class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                                    </div>
+                                  </div>
+                                  <div
+                                    class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-burgundy-50"
+                                    onclick="openLightbox('asset/image/design-poster7.jpeg')">
+                                    <img src="asset/image/design-poster7.jpeg" alt="Design Poster 7"
+                                      class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-300"
+                                      loading="lazy">
+                                    <div
+                                      class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/30 transition-colors flex items-center justify-center">
+                                      <div
+                                        class="group relative cursor-pointer rounded-2xl overflow-hidden border border-burgundy-100 aspect-[9/16] bg-white shadow-xs"
+                                        onclick="openLightbox('asset/image/design-poster7.jpeg')">
+                                        <img src="asset/image/design-poster7.jpeg" alt="Contoh Poster Pelanggan 7"
+                                          class="w-full h-full object-contain group-hover:scale-[1.03] transition-transform duration-300"
+                                          loading="lazy">
+                                        <div
+                                          class="absolute inset-0 bg-burgundy-950/0 group-hover:bg-burgundy-950/25 transition-colors flex items-center justify-center">
+                                          <i data-lucide="zoom-in"
+                                            class="w-8 h-8 text-white opacity-0 group-hover:opacity-100 transition-opacity"></i>
+                                        </div>
+                                      </div>
+                                      <!-- CTA card -->
+                                      <div
+                                        class="rounded-2xl border-2 border-dashed border-burgundy-200 aspect-[9/16] flex flex-col items-center justify-center text-center p-4 bg-burgundy-50 hover:bg-burgundy-100 transition-colors cursor-pointer"
+                                        onclick="document.getElementById('pakej').scrollIntoView({behavior:'smooth'})">
+                                        <i data-lucide="plus-circle" class="w-10 h-10 text-burgundy-600 mb-3"></i>
+                                        <p class="text-sm font-bold text-burgundy-800">Jadikan perniagaan anda yang
+                                          seterusnya!</p>
+                                        <span class="text-xs text-burgundy-600 mt-1">Lihat Pakej &rarr;</span>
+                                      </div>
+                                    </div>
+                                  </div>
+                                </div>
   </section>
 
   <!-- ═══════════════════════════════════
@@ -904,80 +1179,151 @@
   <section id="faq" class="py-20 bg-cream border-t border-burgundy-100">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="text-center mb-12">
-        <span class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Soalan Lazim (FAQ)</span>
+        <span
+          class="text-xs font-extrabold uppercase tracking-widest text-burgundy-700 bg-burgundy-50 px-3 py-1 rounded-full">Soalan
+          Lazim (FAQ)</span>
         <h2 class="text-3xl sm:text-4xl font-extrabold text-burgundy-950 mt-3">Segala Yang Anda Perlu Tahu</h2>
       </div>
 
       <div class="space-y-4">
 
         <div class="faq-item active bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
             <span>1. Di manakah posting promosi akan dilakukan?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Posting promosi akan dilakukan di ruangan <strong>Stories Instagram, Facebook dan TikTok</strong> rasmi Irfan Khairi mengikut pakej yang anda pilih (Bronze, Silver, atau Gold).
+            Posting promosi akan dilakukan di ruangan <strong>Stories Instagram, Facebook dan TikTok</strong> rasmi
+            Irfan Khairi mengikut pakej yang anda pilih (Bronze, Silver, atau Gold).
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>2. Bilakah promosi ini akan dijalankan?</span>
             <span>2. Perniagaan jenis apa yang layak untuk Promo 10X?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
+            Tarikh kempen akan ditetapkan selepas tempahan disahkan. Anda boleh memilih tarikh-tarikh siaran bergantung
+            kepada kekosongan slot harian.
+            <span class="block mt-2 text-xs text-burgundy-600 font-medium">* Tarikh kempen perlu disahkan oleh pasukan
+              kami.</span>
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>3. Perniagaan jenis apa yang layak untuk Promo 10X?</span>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed space-y-2">
-            <p>Promo 10X digalakkan khas untuk <strong>perniagaan kecil-kecilan dan usahawan tempatan</strong>. Hampir semua jenis perniagaan sah layak memohon, tertakluk kepada semakan kesesuaian oleh wakil kami.</p>
-            <p class="text-burgundy-800 font-medium">Nota Etika: Iklan arak, perjudian, skim cepat kaya, atau unsur scam tidak akan diterima sama sekali. Sekiranya perniagaan anda tidak diluluskan, kami akan memulangkan <strong>100% wang tempahan anda</strong>.</p>
+            <p>Promo 10X digalakkan khas untuk <strong>perniagaan kecil-kecilan dan usahawan tempatan</strong>. Hampir
+              semua jenis perniagaan sah layak memohon, tertakluk kepada semakan kesesuaian oleh wakil kami.</p>
+            <p class="text-burgundy-800 font-medium">Nota Etika: Iklan arak, perjudian, skim cepat kaya, atau unsur scam
+              tidak akan diterima sama sekali. Sekiranya perniagaan anda tidak diluluskan, kami akan memulangkan
+              <strong>100% wang tempahan anda</strong>.</p>
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>4. Siapakah yang menyediakan bahan iklan (poster/video)?</span>
             <span>3. Siapakah yang menyediakan bahan iklan (poster/video)?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Pelanggan bertanggungjawab menyediakan poster atau bahan iklan promosi mereka sendiri bersaiz <strong>1080 x 1920 pixel (format menegak Stories)</strong>. Wakil kami akan menghubungi anda dalam masa 24 jam selepas tempahan, dan anda boleh menghantar 1 atau beberapa poster pilihan sebelum promosi bermula.
+            Anda yang menyediakan bahan iklan promosi bersaiz <strong>1080 x 1920 pixel (format menegak
+              Stories)</strong>. Wakil kami akan menghubungi anda dalam masa 24 jam selepas tempahan. Anda bebas
+            memberikan 1 atau beberapa design berbeza sebelum tempoh promosi bermula.
+            Pelanggan bertanggungjawab menyediakan poster atau bahan iklan promosi mereka sendiri bersaiz <strong>1080 x
+              1920 pixel (format menegak Stories)</strong>. Wakil kami akan menghubungi anda dalam masa 24 jam selepas
+            tempahan, dan anda boleh menghantar 1 atau beberapa poster pilihan sebelum promosi bermula.
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>5. Bagaimana jika saya tiada design iklan sendiri?</span>
             <span>4. Bagaimanakah cara membuat bayaran?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Pembayaran dibuat melalui platform <strong>OnPay</strong> yang selamat. Klik butang "Tempah Sekarang" di mana-mana pakej Bronze, Silver, atau Gold untuk memulakan proses tempahan.
+            Tiada masalah! Pasukan kreatif kami boleh menghasilkan rekaan iklan format Stories profesional untuk anda
+            dengan kos tambahan hanya <strong>RM150</strong>. Anda boleh memilih opsyen ini semasa membuat tempahan atau
+            hubungi En. Islah untuk maklumat lanjut.
+            <span class="block mt-2 text-xs text-burgundy-600 font-medium">* Kos design RM150 perlu disahkan.</span>
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>6. Bagaimanakah cara membuat bayaran?</span>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+          </button>
+          <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
+            Pembayaran dibuat melalui platform <strong>OnPay</strong> yang selamat. Klik butang "Tempah Sekarang" di
+            mana-mana pakej Bronze, Silver, atau Gold untuk memulakan proses tempahan.
+          </div>
+        </div>
+
+        <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>7. Apakah beza Pakej Platinum dengan pakej lain?</span>
             <span>5. Apakah beza Pakej Platinum dengan pakej lain?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Pakej Platinum adalah <strong>perkhidmatan berasingan</strong> yang menawarkan product review eksklusif terus oleh Irfan Khairi. Ini bukan sekadar posting Stories &mdash; IK sendiri akan merekod video review 1 minit tentang produk anda dan menyiarkannya di semua platform beliau. Hubungi kami untuk perbincangan lanjut dan harga.
+            Pakej Platinum adalah <strong>perkhidmatan berasingan</strong> yang menawarkan product review eksklusif
+            terus oleh Irfan Khairi. Ini bukan sekadar posting Stories &mdash; IK sendiri akan merekod video review 1
+            minit tentang produk anda dan menyiarkannya di semua platform beliau. Hubungi En. Islah untuk perbincangan
+            lanjut dan harga.
+            Pakej Platinum adalah <strong>perkhidmatan berasingan</strong> yang menawarkan product review eksklusif
+            terus oleh Irfan Khairi. Ini bukan sekadar posting Stories &mdash; IK sendiri akan merekod video review 1
+            minit tentang produk anda dan menyiarkannya di semua platform beliau. Hubungi kami untuk perbincangan lanjut
+            dan harga.
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>8. Bolehkah saya memilih tarikh siaran iklan saya?</span>
             <span>6. Bolehkah saya memilih tarikh siaran iklan saya?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Ya, anda boleh memilih tarikh-tarikh pilihan untuk siaran iklan anda, tertakluk kepada kekosongan slot. Wakil kami akan mengesahkan tarikh bersama anda setelah tempahan diterima.
+            Ya, anda boleh memilih tarikh-tarikh pilihan untuk siaran iklan anda, tertakluk kepada kekosongan slot.
+            Wakil kami akan mengesahkan tarikh bersama anda setelah tempahan diterima.
           </div>
         </div>
 
         <div class="faq-item bg-white rounded-2xl border border-burgundy-100 overflow-hidden">
-          <button onclick="toggleFaq(this)" class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+          <button onclick="toggleFaq(this)"
+            class="w-full px-6 py-5 text-left flex items-center justify-between gap-4 font-bold text-burgundy-950 text-base sm:text-lg cursor-pointer">
+            <span>9. Adakah ada jaminan jika perniagaan saya tidak diluluskan?</span>
             <span>7. Adakah ada jaminan jika perniagaan saya tidak diluluskan?</span>
-            <i data-lucide="chevron-down" class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
+            <i data-lucide="chevron-down"
+              class="faq-icon w-5 h-5 text-burgundy-700 shrink-0 transition-transform duration-300"></i>
           </button>
           <div class="faq-answer px-6 pb-5 text-sm sm:text-base text-gray-600 leading-relaxed">
-            Ya! Sekiranya perniagaan anda tidak diluluskan oleh pasukan Irfan Khairi, kami akan memulangkan <strong>100% wang tempahan anda</strong> tanpa sebarang potongan.
+            Ya! Sekiranya perniagaan anda tidak diluluskan oleh pasukan Irfan Khairi, kami akan memulangkan <strong>100%
+              wang tempahan anda</strong> tanpa sebarang potongan.
           </div>
         </div>
 
@@ -989,13 +1335,15 @@
        SECTION 06: ABOUT IRFAN KHAIRI
   ═══════════════════════════════════ -->
   <section id="tentang-ik" class="py-20 bg-burgundy-950 text-white relative overflow-hidden">
-    <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full border border-champagne-400/10 pointer-events-none"></div>
+    <div class="absolute -top-32 -right-32 w-96 h-96 rounded-full border border-champagne-400/10 pointer-events-none">
+    </div>
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
       <div class="grid lg:grid-cols-12 gap-12 items-center">
 
         <!-- Left: Profile Visual -->
         <div class="lg:col-span-5">
-          <div class="bg-gradient-to-br from-burgundy-800 to-burgundy-900 p-6 sm:p-8 rounded-3xl border border-champagne-400/30 shadow-2xl">
+          <div
+            class="bg-gradient-to-br from-burgundy-800 to-burgundy-900 p-6 sm:p-8 rounded-3xl border border-champagne-400/30 shadow-2xl">
             <div class="aspect-[4/3] rounded-2xl overflow-hidden bg-burgundy-950 mb-6 relative border border-white/10">
               <img src="asset/image/profil-ik.jpg" alt="Irfan Khairi" class="w-full h-full object-cover"
                 onerror="this.onerror=null;this.style.display='none';this.parentElement.classList.add('flex','items-center','justify-center');this.parentElement.innerHTML+='<span class=\'font-serif font-bold text-5xl text-champagne-200\'>IK</span>'">
@@ -1007,6 +1355,7 @@
               </div>
               <div class="bg-burgundy-950/70 p-4 rounded-2xl border border-white/5">
                 <span class="block text-2xl font-extrabold text-champagne-300">KL &amp; Dubai</span>
+                <span class="text-xs text-burgundy-200">Operasi Antarabangsa*</span>
                 <span class="text-xs text-burgundy-200">Operasi Antarabangsa</span>
               </div>
             </div>
@@ -1016,12 +1365,18 @@
           <div class="mt-6 flex gap-3">
             <a href="https://www.instagram.com/irfan_khairi/?hl=en" target="_blank" rel="noopener noreferrer"
               class="flex-1 py-3 rounded-xl bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600 text-white text-sm font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z" />
+              </svg>
               Instagram
             </a>
             <a href="https://www.facebook.com/irfankhairi.fb" target="_blank" rel="noopener noreferrer"
               class="flex-1 py-3 rounded-xl bg-[#1877F2] text-white text-sm font-bold flex items-center justify-center gap-2 hover:opacity-90 transition-opacity">
-              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+              <svg class="w-4 h-4 fill-current" viewBox="0 0 24 24">
+                <path
+                  d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+              </svg>
               Facebook
             </a>
           </div>
@@ -1029,7 +1384,8 @@
 
         <!-- Right: Biography -->
         <div class="lg:col-span-7">
-          <span class="text-xs font-extrabold uppercase tracking-widest text-champagne-300 bg-burgundy-800 px-3.5 py-1.5 rounded-full">
+          <span
+            class="text-xs font-extrabold uppercase tracking-widest text-champagne-300 bg-burgundy-800 px-3.5 py-1.5 rounded-full">
             Kenali Mentor &amp; Influencer Anda
           </span>
           <h2 class="text-3xl sm:text-4xl font-extrabold text-white mt-4 mb-6">
@@ -1038,13 +1394,20 @@
 
           <div class="space-y-4 text-burgundy-100 text-base leading-relaxed">
             <p>
-              <strong class="text-white">Irfan Khairi</strong>, pengasas OpenEducation di bawah <strong>Irfan Khairi Sdn Bhd</strong> telah menempa nama di Malaysia dan dikenali sebagai <em>"Jutawan Internet"</em> oleh pihak media bermula tahun 2005. Seorang speaker profesional, penulis buku terlaris, personaliti TV &amp; radio, dan kini ikon content creator digital.
+              <strong class="text-white">Irfan Khairi</strong>, pengasas OpenEducation di bawah <strong>Irfan Khairi Sdn
+                Bhd</strong> telah menempa nama di Malaysia dan dikenali sebagai <em>"Jutawan Internet"</em> oleh pihak
+              media bermula tahun 2005. Seorang speaker profesional, penulis buku terlaris, personaliti TV &amp; radio,
+              dan kini ikon content creator digital.
             </p>
             <p>
-              Beliau telah melahirkan beribu-ribu usahawan Internet yang berjaya di Malaysia dan luar negara. Bermula 2016, Irfan Khairi menubuhkan <strong>IK Institute of Business</strong> dan <strong>Expert Ignite</strong> (agensi media sosial) di Dubai, UAE bagi mengembangkan sayap perniagaan ke pasaran global.
+              Beliau telah melahirkan beribu-ribu usahawan Internet yang berjaya di Malaysia dan luar negara. Bermula
+              2016, Irfan Khairi menubuhkan <strong>IK Institute of Business</strong> dan <strong>Expert Ignite</strong>
+              (agensi media sosial) di Dubai, UAE bagi mengembangkan sayap perniagaan ke pasaran global.
             </p>
             <p>
-              Dengan gabungan lebih <strong class="text-champagne-300">4.2 juta followers</strong> merentasi TikTok, Facebook, Instagram dan YouTube, beliau memegang rekod pengikut paling ramai dalam kalangan mentor dan sifu perniagaan di Malaysia.
+              Dengan gabungan lebih <strong class="text-champagne-300">4.2 juta followers</strong> merentasi TikTok,
+              Facebook, Instagram dan YouTube, beliau memegang rekod pengikut paling ramai dalam kalangan mentor dan
+              sifu perniagaan di Malaysia.
             </p>
           </div>
 
@@ -1064,7 +1427,8 @@
             </div>
           </div>
 
-          <p class="mt-4 text-xs text-burgundy-400">*Profil dan pencapaian Irfan Khairi perlu disahkan sebelum penerbitan.</p>
+          <p class="mt-4 text-xs text-burgundy-400">*Profil dan pencapaian Irfan Khairi perlu disahkan sebelum
+            penerbitan.</p>
         </div>
 
       </div>
@@ -1076,12 +1440,15 @@
   ═══════════════════════════════════ -->
   <section class="py-20 bg-gradient-to-br from-burgundy-900 via-burgundy-800 to-burgundy-950 text-white">
     <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <span class="text-xs font-extrabold uppercase tracking-widest text-champagne-300 bg-burgundy-800 px-3.5 py-1.5 rounded-full">Jangan Tangguh Lagi</span>
+      <span
+        class="text-xs font-extrabold uppercase tracking-widest text-champagne-300 bg-burgundy-800 px-3.5 py-1.5 rounded-full">Jangan
+        Tangguh Lagi</span>
       <h2 class="text-3xl sm:text-5xl font-extrabold text-white mt-4 mb-4">
         Siapkan Perniagaan Anda<br>
         <span class="gold-gradient-text font-serif italic">Untuk Dunia Digital</span>
       </h2>
       <p class="text-burgundy-100 text-base sm:text-lg mb-10 max-w-2xl mx-auto">
+        Slot terhad. Hubungi En. Islah sekarang atau terus tempah pakej pilihan anda melalui OnPay.
         Slot terhad. Hubungi kami sekarang atau terus tempah pakej pilihan anda melalui OnPay.
       </p>
       <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
@@ -1090,9 +1457,11 @@
           <i data-lucide="shopping-cart" class="w-5 h-5"></i>
           TEMPAH SEKARANG
         </a>
-        <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi" target="_blank" rel="noopener noreferrer"
+        <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi"
+          target="_blank" rel="noopener noreferrer"
           class="w-full sm:w-auto inline-flex items-center justify-center gap-2 px-7 py-4 rounded-2xl text-base font-semibold text-white bg-white/10 hover:bg-white/15 border border-white/20 transition-all">
           <i data-lucide="message-circle" class="w-5 h-5 text-champagne-300"></i>
+          WhatsApp En. Islah
           Hubungi Kami
         </a>
       </div>
@@ -1106,76 +1475,113 @@
     <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
       <div class="grid md:grid-cols-3 gap-10 pb-12 border-b border-burgundy-900">
 
-        <!-- Company Information -->
-        <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
-          <div class="flex items-center gap-3 mb-4">
-            <div class="w-10 h-10 rounded-xl bg-burgundy-800 border border-champagne-400/40 flex items-center justify-center text-champagne-300 font-serif font-bold text-xl">IK</div>
-            <div>
-              <span class="block text-xs font-bold uppercase tracking-wider text-champagne-300">Company Information</span>
-              <span class="font-extrabold text-white text-base tracking-tight">Irfan Khairi Sdn Bhd</span>
+        <!-- Brand -->
+        <div>
+          <!-- Company Information -->
+          <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
+            <div class="flex items-center gap-3 mb-4">
+              <div
+                class="w-10 h-10 rounded-xl bg-burgundy-800 border border-champagne-400/40 flex items-center justify-center text-champagne-300 font-serif font-bold text-xl">
+                IK</div>
+              <span class="font-extrabold text-white text-lg tracking-tight">Irfan Khairi Sdn Bhd</span>
+              <div>
+                <span class="block text-xs font-bold uppercase tracking-wider text-champagne-300">Company
+                  Information</span>
+                <span class="font-extrabold text-white text-base tracking-tight">Irfan Khairi Sdn Bhd</span>
+              </div>
+            </div>
+            <p class="text-sm text-burgundy-300 leading-relaxed mb-5">Platform pengiklanan rasmi Promo 10X untuk
+              membantu usahawan tempatan melonjakkan jenama mereka kepada jutaan audiens.</p>
+            <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20ada%20pertanyaan%20mengenai%20Promo%2010X%20IK"
+              target="_blank" rel="noopener noreferrer"
+              class="inline-flex items-center gap-2 text-sm font-bold text-champagne-300 hover:text-white transition-colors">
+              <i data-lucide="phone" class="w-4 h-4"></i>
+              <span>WhatsApp En. Islah: 012-7715002</span>
+            </a>
+            <p class="text-sm text-burgundy-300 leading-relaxed mb-4">Platform pengiklanan rasmi Promo 10X untuk
+              membantu usahawan tempatan melonjakkan jenama mereka.</p>
+            <div class="space-y-2.5">
+              <a href="mailto:islahudin@iksbmail.com"
+                class="flex items-center gap-2 text-sm font-semibold text-champagne-200 hover:text-white transition-colors">
+                <i data-lucide="mail" class="w-4 h-4 text-champagne-400 shrink-0"></i>
+                <span>islahudin@iksbmail.com</span>
+              </a>
+              <a href="https://wa.me/60127715002" target="_blank" rel="noopener noreferrer"
+                class="flex items-center gap-2 text-sm font-bold text-champagne-300 hover:text-white transition-colors">
+                <i data-lucide="phone" class="w-4 h-4 text-champagne-400 shrink-0"></i>
+                <span>Hubungi Kami: 012-7715002</span>
+              </a>
             </div>
           </div>
-          <p class="text-sm text-burgundy-300 leading-relaxed mb-4">Platform pengiklanan rasmi Promo 10X untuk membantu usahawan tempatan melonjakkan jenama mereka.</p>
-          <div class="space-y-2.5">
-            <a href="mailto:islahudin@iksbmail.com"
-              class="flex items-center gap-2 text-sm font-semibold text-champagne-200 hover:text-white transition-colors">
-              <i data-lucide="mail" class="w-4 h-4 text-champagne-400 shrink-0"></i>
-              <span>islahudin@iksbmail.com</span>
-            </a>
-            <a href="https://wa.me/60127715002" target="_blank" rel="noopener noreferrer"
-              class="flex items-center gap-2 text-sm font-bold text-champagne-300 hover:text-white transition-colors">
-              <i data-lucide="phone" class="w-4 h-4 text-champagne-400 shrink-0"></i>
-              <span>Hubungi Kami: 012-7715002</span>
-            </a>
+
+          <!-- KL HQ -->
+          <!-- HQ Malaysia -->
+          <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
+            <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-2">
+              <i data-lucide="map-pin" class="w-4 h-4"></i>
+              <span>Ibu Pejabat Kuala Lumpur</span>
+              <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-3">
+                <i data-lucide="map-pin" class="w-4 h-4 shrink-0"></i>
+                <span>HQ Malaysia</span>
+              </div>
+              <p class="text-sm font-bold text-white mb-1">Irfan Khairi Sdn Bhd</p>
+              <p class="text-sm text-burgundy-100 leading-relaxed">
+                Unit 19-2, 19-3 &amp; 19-3A Oval Damansara,<br>
+                No 685 Jalan Damansara,<br>
+                60000 Kuala Lumpur, Malaysia.
+                48-3, Jalan PJU 5/21, The Strand<br>
+                Kota Damansara, 47810 Selangor<br>
+                Malaysia.
+              </p>
+              <p class="text-xs text-burgundy-400 mt-2">*Alamat perlu disahkan sebelum penerbitan.</p>
+            </div>
+
+            <!-- Dubai HQ -->
+            <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
+              <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-2">
+                <i data-lucide="globe" class="w-4 h-4"></i>
+                <span>Pejabat Antarabangsa (Dubai)</span>
+                <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-3">
+                  <i data-lucide="globe" class="w-4 h-4 shrink-0"></i>
+                  <span>Dubai HQ</span>
+                </div>
+                <p class="text-sm text-burgundy-100 leading-relaxed">
+                  Marina Plaza, Dubai Marina,<br>
+                  Dubai, United Arab Emirates.
+                </p>
+                <p class="text-xs text-burgundy-400 mt-2">*Alamat perlu disahkan sebelum penerbitan.</p>
+              </div>
+
+            </div>
+
+            <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-burgundy-400">
+              <p>Hakcipta Terpelihara &copy; 2025 Irfan Khairi Sdn Bhd. Semua hak cipta dilindungi.</p>
+              <p>Hakcipta Terpelihara &copy; 2026 Irfan Khairi Sdn Bhd. Semua hak cipta dilindungi.</p>
+              <div class="flex items-center gap-6">
+                <a href="#pakej" class="hover:text-champagne-300 transition-colors">Pakej Promo</a>
+                <a href="#faq" class="hover:text-champagne-300 transition-colors">Terma &amp; Syarat</a>
+                <a href="#faq" class="hover:text-champagne-300 transition-colors">FAQ</a>
+                <a href="https://wa.me/60127715002" target="_blank" rel="noopener noreferrer"
+                  class="hover:text-champagne-300 transition-colors">Hubungi Kami</a>
+              </div>
+            </div>
           </div>
-        </div>
-
-        <!-- HQ Malaysia -->
-        <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
-          <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-3">
-            <i data-lucide="map-pin" class="w-4 h-4 shrink-0"></i>
-            <span>HQ Malaysia</span>
-          </div>
-          <p class="text-sm font-bold text-white mb-1">Irfan Khairi Sdn Bhd</p>
-          <p class="text-sm text-burgundy-100 leading-relaxed">
-            48-3, Jalan PJU 5/21, The Strand<br>
-            Kota Damansara, 47810 Selangor<br>
-            Malaysia.
-          </p>
-        </div>
-
-        <!-- Dubai HQ -->
-        <div class="bg-burgundy-900/40 p-6 rounded-2xl border border-burgundy-800/60">
-          <div class="flex items-center gap-2 text-champagne-300 font-bold text-sm uppercase tracking-wider mb-3">
-            <i data-lucide="globe" class="w-4 h-4 shrink-0"></i>
-            <span>Dubai HQ</span>
-          </div>
-          <p class="text-sm text-burgundy-100 leading-relaxed">
-            Marina Plaza, Dubai Marina,<br>
-            Dubai, United Arab Emirates.
-          </p>
-        </div>
-
-      </div>
-
-      <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-burgundy-400">
-        <p>Hakcipta Terpelihara &copy; 2026 Irfan Khairi Sdn Bhd. Semua hak cipta dilindungi.</p>
-        <div class="flex items-center gap-6">
-          <a href="#pakej" class="hover:text-champagne-300 transition-colors">Pakej Promo</a>
-          <a href="#faq" class="hover:text-champagne-300 transition-colors">FAQ</a>
-          <a href="https://wa.me/60127715002" target="_blank" rel="noopener noreferrer" class="hover:text-champagne-300 transition-colors">Hubungi Kami</a>
-        </div>
-      </div>
-    </div>
   </footer>
 
   <!-- ═══════════════════════════════════
        FLOATING WHATSAPP BUTTON
   ═══════════════════════════════════ -->
-  <a href="https://wa.me/60127715002" target="_blank" rel="noopener noreferrer"
+  <a href="https://wa.me/60127715002?text=Salam%20En%20Islah%2C%20saya%20berminat%20dengan%20Promo%2010X%20Irfan%20Khairi"
+    target="_blank" rel="noopener noreferrer" <a href="https://wa.me/60127715002" target="_blank"
+    rel="noopener noreferrer"
     class="fixed bottom-6 right-6 z-50 inline-flex items-center gap-2.5 px-4 py-3 rounded-2xl bg-[#25D366] text-white font-bold text-sm shadow-2xl hover:bg-[#1ebe5d] transition-all transform hover:scale-105"
+    aria-label="WhatsApp En Islah">
     aria-label="Hubungi Kami">
-    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.15c-.24.68-1.39 1.25-1.91 1.33-.53.08-1.2.11-3.52-.85-2.97-1.23-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.45c.27-.3.59-.37.79-.37.2 0 .39 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.29.77 1.27 1.66 2.06 1.14 1.01 2.1 1.33 2.4 1.48.29.15.47.13.64-.07.18-.2.76-.89.96-1.2.2-.31.41-.26.68-.16.27.1.1.72 2.5 1.7 1.74.07.12.12.18.15.26.03.08.03.46-.21 1.14z"/></svg>
+    <svg class="w-5 h-5 fill-current" viewBox="0 0 24 24">
+      <path
+        d="M12.04 2c-5.46 0-9.91 4.45-9.91 9.91 0 1.75.46 3.45 1.32 4.95L2.05 22l5.25-1.38c1.45.79 3.08 1.21 4.74 1.21 5.46 0 9.91-4.45 9.91-9.91 0-2.65-1.03-5.14-2.9-7.01A9.816 9.816 0 0012.04 2zm5.78 14.15c-.24.68-1.39 1.25-1.91 1.33-.53.08-1.2.11-3.52-.85-2.97-1.23-4.88-4.24-5.03-4.44-.15-.2-1.2-1.6-1.2-3.05s.76-2.16 1.03-2.45c.27-.3.59-.37.79-.37.2 0 .39 0 .57.01.18.01.43-.07.67.51.24.59.83 2.03.9 2.18.07.15.12.33.02.53-.1.2-.15.32-.3.5-.15.17-.31.39-.45.52-.15.15-.3.31-.13.61.17.29.77 1.27 1.66 2.06 1.14 1.01 2.1 1.33 2.4 1.48.29.15.47.13.64-.07.18-.2.76-.89.96-1.2.2-.31.41-.26.68-.16.27.1.1.72 2.5 1.7 1.74.07.12.12.18.15.26.03.08.03.46-.21 1.14z" />
+    </svg>
+    <span>WhatsApp En. Islah</span>
     <span>Hubungi Kami</span>
   </a>
 
@@ -1183,10 +1589,12 @@
        LIGHTBOX
   ═══════════════════════════════════ -->
   <div id="lightbox" class="fixed inset-0 z-50 bg-black/90 items-center justify-center p-4" onclick="closeLightbox()">
-    <button onclick="closeLightbox()" class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white z-10">
+    <button onclick="closeLightbox()"
+      class="absolute top-4 right-4 w-10 h-10 rounded-full bg-white/10 hover:bg-white/20 flex items-center justify-center text-white z-10">
       <i data-lucide="x" class="w-5 h-5"></i>
     </button>
-    <img id="lightbox-img" src="" alt="Poster" class="max-h-[90vh] max-w-[90vw] rounded-2xl shadow-2xl object-contain" onclick="event.stopPropagation()">
+    <img id="lightbox-img" src="" alt="Poster" class="max-h-[90vh] max-w-[90vw] rounded-2xl shadow-2xl object-contain"
+      onclick="event.stopPropagation()">
   </div>
 
   <!-- ═══════════════════════════════════
@@ -1241,23 +1649,31 @@
     // Interactive 3D Social Showcase Carousel
     const socialMeta = [
       {
+        title: 'TikTok Official',
+        handle: '@irfan.khairi \u2022 90.7M Likes',
+        count: '2.3 JUTA*',
         title: 'TikTok',
         handle: '@irfankhairi',
-        count: '2.0 Juta',
+        count: '2.3 Juta+',
         bg: 'bg-black border border-white/15',
         svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/></svg>'
       },
       {
+        title: 'Facebook Page',
+        handle: 'Irfan Khairi Verified',
+        count: '1.4 JUTA*',
         title: 'Facebook',
         handle: 'Irfan Khairi',
-        count: '1.3 Juta',
+        count: '1.4 Juta+',
         bg: 'bg-[#1877F2]',
         svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>'
       },
       {
         title: 'Instagram',
+        handle: '@irfan_khairi \u2022 4,212 Posts',
+        count: '431K*',
         handle: '@irfan_khairi',
-        count: '428,000+',
+        count: '431k+',
         bg: 'bg-gradient-to-tr from-amber-500 via-pink-600 to-purple-600',
         svg: '<svg class="w-5 h-5 fill-current" viewBox="0 0 24 24"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zM12 0C8.741 0 8.333.014 7.053.072 2.695.272.273 2.69.073 7.052.014 8.333 0 8.741 0 12c0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98C8.333 23.986 8.741 24 12 24c3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98C15.668.014 15.259 0 12 0zm0 5.838a6.162 6.162 0 100 12.324 6.162 6.162 0 000-12.324zM12 16a4 4 0 110-8 4 4 0 010 8zm6.406-11.845a1.44 1.44 0 100 2.881 1.44 1.44 0 000-2.881z"/></svg>'
       }
@@ -1365,4 +1781,5 @@
   </script>
 
 </body>
+
 </html>
